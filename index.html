@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>LevelDock</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 50px;
+    color: #22c55e;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #22c55e;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+.card {
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    background: #1e293b;
+    border-radius: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>LevelDock</h1>
+    <p>Convierte tu vida fitness en un videojuego 🎮</p>
+
+    <div class="card">
+        <h2>Nivel 1</h2>
+        <p>XP: 0 / 100</p>
+        <button onclick="ganarXP()">Completar misión</button>
+    </div>
+</div>
+
+<script>
+let xp = 0;
+
+function ganarXP() {
+    xp += 10;
+    alert("Ganaste 10 XP 🔥 Total: " + xp);
+}
+</script>
+
+</body>
+</html>
